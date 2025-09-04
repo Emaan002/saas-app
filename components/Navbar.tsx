@@ -12,7 +12,7 @@ const Navbar = () => {
       </Link>
       <div>
         <NavItems/>
-        <p>sign in</p>
+        {/* <p>sign in</p> */}
       </div>
     </nav>
   );

@@ -1,9 +1,11 @@
-@import url("https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&display=swap");
-/* @import "tailwindcss"; */
-@import "tw-animate-css";
 @tailwind base;
 @tailwind components;
 @tailwind utilities; 
+
+@import url("https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&display=swap");
+/* @import "tailwindcss"; */
+@import "tw-animate-css";
+
 
 @custom-variant dark (&:is(.dark *));
 
@@ -149,7 +151,7 @@ body {
     @apply flex flex-wrap gap-4 w-full max-md:justify-center;
   }
   .companion-card {
-    @apply flex flex-col rounded-4xl border border-black px-4 py-4 gap-5 w-full min-lg:max-w-[410px] justify-between;
+    @apply flex flex-col rounded-4xl border border-black px-4 py-4 gap-5 w-full lg:max-w-[26rem] justify-between;
   }
   .subject-badge {
     @apply bg-black text-white rounded-4xl text-sm px-2 py-1 capitalize;
@@ -225,5 +227,13 @@ body {
   .no-scrollbar {
     -ms-overflow-style: none;
     scrollbar-width: none;
+  }
+  .rounded-4xl {
+    border-radius: 2rem; /* Adjust to your desired value, e.g., 2rem = 32px */
+  }
+  .min-lg\:max-w-\[410px\] {
+    @media (min-width: 1024px) {
+      max-width: 410px;
+    }
   }
 }
